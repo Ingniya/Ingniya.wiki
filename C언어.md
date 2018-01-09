@@ -6,7 +6,10 @@
 > p는 주소값을 저장하는 '명'이다.
 
 <br />
-`int *p -> int *(p)`
+
+```c
+int *p -> int *(p)
+```
 > \- *은 명 'p'가 주소값을 저장한다는 의미
 > \- 그 주소값은 int형
 
@@ -21,7 +24,7 @@
 
 <br />
 
-```
+```c
 int (*fp)(int a, int b)
 -> int (int a, int b) (*(fp))
 ```
@@ -34,7 +37,7 @@ int (*fp)(int a, int b)
 
 ## 심화1
 ### 함수의 주소값을 반환하는 함수포인터
-```
+```c
 int add(int a, int b)
 {
 	return a+b;
@@ -55,7 +58,7 @@ int main()
 
 <br />
 
-```
+```c
 int (*getAdd())(int a, int b)
   -> int (int a, int b)(*(getAdd()))
 ```
@@ -65,7 +68,7 @@ int (*getAdd())(int a, int b)
 
 <br />
 
-```
+```c
 getAdd()(4,1)
 -> add(4,1)
 ```
@@ -73,7 +76,7 @@ getAdd()(4,1)
 
 ## 심화2
 ### 심화1을 좀 더 풀어서~!
-```
+```c
 int add(int a, int b)
 {
 	return a+b;
@@ -98,7 +101,7 @@ int main()
 
 <br />
  
-```
+```c
 fp(8,9)
 -> add(8,9)
 //fp == getAdd() == add
@@ -106,7 +109,7 @@ fp(8,9)
 
 ## 심화3
 ### 과연 그냥 변수의 주소값도 반환이 될까?
-```
+```c
 int num = 5;
 
 int *getNum()
@@ -124,7 +127,7 @@ int main()
 
 <br />
 
-```
+```c
 *getNum()
 -> *(&Num)
 -> Num
@@ -132,7 +135,7 @@ int main()
 
 ## 심화4
 ### 그럼 과연 이건???
-```
+```c
 int num = 5;
 
 int (*getNum())(int a, int b)
@@ -151,7 +154,7 @@ int main()
 
 <br />
 
-```
+```c
 printf("Num : %d",**(getNum()));
 ```
 > 이상한 값이 나온다...
@@ -159,7 +162,7 @@ printf("Num : %d",**(getNum()));
 
 <br />
  
-```
+```c
 printf("Num : %d", *(getNum()(1,4)));
 ```
 > 컴파일 시 문법 오류
