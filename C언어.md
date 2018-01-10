@@ -29,8 +29,8 @@ int (*fp)(int a, int b)
 -> int (int a, int b) (*(fp))
 ```
 
-> \- 역시 *은 명 'fp'가 주소값을 저장한다는 의미
-> \- 그 주소값은 int (int a, int b)형
+> \- 역시 *은 명 'fp'가 주소값을 저장한다는 의미<br />
+> \- 그 주소값은 int (int a, int b)형<br />
 > \- 즉, 함수의 주소값을 반환한다는 것
 
 <br />
@@ -62,8 +62,8 @@ int main()
 int (*getAdd())(int a, int b)
   -> int (int a, int b)(*(getAdd()))
 ```
-> \- 이 다음에 오는 {}는 getAdd()의 동작에 대한 정의
-> \- *으로 getAdd()는 주소값을 반환하는 함수
+> \- 이 다음에 오는 {}는 getAdd()의 동작에 대한 정의<br />
+> \- *으로 getAdd()는 주소값을 반환하는 함수<br />
 > \- 반환하는 주소값은 위의 타입의 함수의 주소값
 
 <br />
