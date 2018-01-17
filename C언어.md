@@ -15,8 +15,20 @@ int *p -> int *(p)
 
 <br />
 
+`continue`
+```c
+while(1)
+{
+   continue;
+   .
+   .
+   .
+}
+```
+> continue 밑의 코드는 무시한다.<br />
+> 반복문에서 굳이 실행이 불필요한 인덱스에서 사용<br />
 
-
+<br />
 
 ## 함수 포인터
 `int (*fp)(int a, int b)`
