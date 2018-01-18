@@ -1,5 +1,5 @@
 # 여러 소스파일로 모듈만들 때
-```bash
+```makefile
 obj-m += test.o
 test-objs := sk.o jg.o
 
