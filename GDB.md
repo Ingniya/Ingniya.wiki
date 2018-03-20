@@ -90,7 +90,7 @@ http://ftp.gnu.org/gnu/gdb
 
 ##### CLI
 1. `$./gdbserver 타겟보드IP:포트번호 디버깅대상파일경로`
-    > ex)`$gdbserver 192.168.0.82:/mnt/flash/jgchoi/ ./setcon`<br />
+    > ex)`$gdbserver 192.168.0.82:3333 ./setcon`<br />
 
 2. 먼저 타겟보드에서 gdbserver를 실행한 후 호스트에서 gdb_cross 실행
 
